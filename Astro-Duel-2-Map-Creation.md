@@ -4,27 +4,36 @@ Astro Duel 2 uses map files created in the open source tilemap editor Tiled, usi
 
 Tiled can be downloaded from [itch.io](https://thorbjorn.itch.io/tiled) or [GitHub Releases](https://github.com/mapeditor/tiled/releases). Documentation can be found on the official [Tiled Documentation](https://doc.mapeditor.org/en/latest/) site.
 
-Astro Duel 2 maps were created using Tiled versions `1.2.4` and `1.9.2`, but Tiled versions up to `1.12.2` have been verified to work.
+Astro Duel 2 maps were created using Tiled versions `1.2.4` and `1.9.2`, but recent versions work (`1.12.2` tested).
+
+## Tiled Project Setup
+
+After installing Tiled, create a project for Astro Duel 2's level folder:
+
+1. Open Tiled
+2. Press the "New Project" button, or in the menu bar select "File/New/New Project".
+3. Navigate to your Astro Duel 2 install directory.
+   1. To find your Astro Duel 2 install directory, right click the game in Steam, and select "Manage/Browse local files".
+4. Navigate to the "res/levels" folder.
+5. Change "File name" from `untitled.tiled_project` to `AstroDuel2.tiled-project`.
+6. Press "Save".
+7. In the menu bar select "Project/Project Properties...".
+8. Set the "Compatibility Version" dropdown to `Tiled 1.9`.
+9. Press "OK".
 
 ## Maps
 
-To find your Astro Duel 2 install directory, right click the game in steam, and select "Manage/Browse local files".
+Maps are found in the resources folder (`res` under the game's install directory) under the levels folder at `res/levels`. Legacy maps are packed into the binary, and can not be accessed.
 
-Maps are found in the resources folder, `res` under the game's install directory. You can find maps under the levels folder at `res/levels`. Returning maps are packed into the binary, and can not be accessed.
-
-Maps are organized into Modes (Co-op, Versus, Warmup), and Worlds. Maps created for a specific mode are not supported when opened in another mode, and may cause a crash. Likewise Cash Grab maps cannot be opened as non-cash-grab maps, and will cause a crash.
+Maps are organized into Modes (Co-op, Versus, Warmup), and Worlds. Maps created for one mode are not supported when opened in another mode, and may cause a crash. Similarly Cash-Grab maps cannot be opened as non-Cash-Grab maps, and will cause a crash.
 
 Worlds in Astro Duel 2 interpret layers differently - it's possible to use a map created for one world in another, but the results will vary, and may crash.
 
 ### Versus
 
-In the base game, maps are loaded for their respective world under their world folder, based on the naming convention `<world><#>`, with # starting from 1, up to a value hardcoded for each world. This is called the "Level Pool", and is what's selected from in the Versus game mode.
+Maps are loaded for their respective world based on the naming convention `<world><#>`, with # starting from 1, up to a value hardcoded for each world. This is called the level pool. The overlay mod adds support for loading ALL maps under each world folder `res/<world>/...`, and adding them to the level pool, regardless of their naming.
 
-The Overlay mod adds support for:
-
-1. Loading all versus maps under each world folder `res/<world>/...`.
-2. Controlling the contents of the Level Pool.
-3. Custom randomization logic.
+#### Mode Rules
 
 Pilot Hunters / Team Annihilation: The first 12 maps in the pool will be selected from randomly.
 
