@@ -38,3 +38,29 @@ Maps are loaded for their respective world based on the naming convention `<worl
 Pilot Hunters / Team Annihilation: The first 12 maps in the pool will be selected from randomly.
 
 Deathmatch: The first 20 maps loaded will be displayed in the level picker.
+
+### Worlds
+
+| World                 | Folder    | Default Maps |
+| --------------------- | --------- | ------------ |
+| [Old Mines](Mines.md) | mines     | 9            |
+| Frontier              | frontier  | 8            |
+| Flare Watch           | flare     | 8            |
+| Dark Lab              | darklab   | 8            |
+| Echo City             | echocity  | 9            |
+| Highrise              | highrise  | 8            |
+| Sunken Temple         | sunken    | 9            |
+| Graveyard             | graveyard | 8            |
+| Gas Rigs              | gasrigs   | 8            |
+
+### Layers
+
+#### spawn
+
+Contains tiles from the "spawn" tile set. This includes gameplay elements that are spawned systematically - player and item spawn points, destructible props (plants, chandeliers, etc.), teleporters, etc.
+
+fg
+
+detail
+
+bg
