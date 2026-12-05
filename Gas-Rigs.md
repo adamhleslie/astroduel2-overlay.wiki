@@ -15,4 +15,5 @@ spawn, detail
 `v2`: On
 
 ## Cheat Sheet
-<img width="878" height="576" alt="GasRigs" src="https://github.com/user-attachments/assets/128a645c-3669-4d58-935f-c7af729bf7e2" />
+
+<img width="972" height="720" alt="GasRigs" src="https://github.com/user-attachments/assets/d61fef9b-bf9a-4967-a00c-bd2be49b7401" />
