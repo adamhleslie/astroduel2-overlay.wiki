@@ -11,4 +11,5 @@ spawn, detail
 `v2`: On
 
 ## Cheat Sheet
-<img width="878" height="576" alt="OldMines" src="https://github.com/user-attachments/assets/7e81cd0e-dc21-4e46-8883-d751087e1780" />
+<img width="875" height="648" alt="OldMines" src="https://github.com/user-attachments/assets/6bdc9db2-7387-4f84-aa13-44b66ea23d27" />
+
