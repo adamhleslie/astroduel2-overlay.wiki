@@ -23,7 +23,7 @@ After installing Tiled, create a project for Astro Duel 2's level folder:
 
 ## Maps
 
-Maps are found in the resources folder (`res` under the game's install directory) under the levels folder at `res/levels`. Legacy maps are packed into the binary, and can not be accessed.
+Maps are found in the resources folder (`res` in the game's install directory) under the levels folder at `res/levels`. Legacy maps are packed into the binary, and can not be accessed.
 
 Maps are organized into Modes (Co-op, Versus, Warmup), and Worlds. Maps created for one mode are not supported when opened in another mode, and may cause a crash. Similarly Cash-Grab maps cannot be opened as non-Cash-Grab maps, and will cause a crash.
 
