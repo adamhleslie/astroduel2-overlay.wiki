@@ -16,4 +16,4 @@ spawn, detail
 
 ## Cheat Sheet
 
-<img width="972" height="720" alt="GasRigs" src="https://github.com/user-attachments/assets/d61fef9b-bf9a-4967-a00c-bd2be49b7401" />
+<img width="875" height="648" alt="GasRigs" src="https://github.com/user-attachments/assets/d61fef9b-bf9a-4967-a00c-bd2be49b7401" />
