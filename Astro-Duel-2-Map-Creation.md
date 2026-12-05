@@ -43,7 +43,7 @@ Deathmatch: The first 20 maps loaded will be displayed in the level picker.
 
 | World                 | Folder    | Default Maps |
 | --------------------- | --------- | ------------ |
-| [Old Mines](Mines.md) | mines     | 9            |
+| [Old Mines](https://github.com/adamhleslie/astroduel2-overlay/wiki/Mines) | mines     | 9            |
 | Frontier              | frontier  | 8            |
 | Flare Watch           | flare     | 8            |
 | Dark Lab              | darklab   | 8            |
