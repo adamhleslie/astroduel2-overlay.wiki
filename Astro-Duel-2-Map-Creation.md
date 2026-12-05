@@ -51,7 +51,7 @@ Deathmatch: The first 20 maps loaded will be displayed in the level picker.
 | Highrise              | highrise  | 8            |
 | Sunken Temple         | sunken    | 9            |
 | Graveyard             | graveyard | 8            |
-| Gas Rigs              | gasrigs   | 8            |
+| [Gas Rigs](https://github.com/adamhleslie/astroduel2-overlay/wiki/Gas-Rigs)              | gasrigs   | 8            |
 
 ### Layers
 
