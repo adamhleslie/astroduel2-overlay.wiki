@@ -45,15 +45,15 @@ Deathmatch: The first 20 maps loaded will be displayed in the level picker.
 
 | World                 | Folder    | Default Maps |
 | --------------------- | --------- | ------------ |
-| [Old Mines](https://github.com/adamhleslie/astroduel2-overlay/wiki/Old-Mines) | mines     | 9            |
-| Frontier              | frontier  | 8            |
-| [Flare Watch](https://github.com/adamhleslie/astroduel2-overlay/wiki/Flare-Watch)           | flare     | 8            |
-| Dark Lab              | darklab   | 8            |
-| Echo City             | echocity  | 9            |
-| Highrise              | highrise  | 8            |
-| Sunken Temple         | sunken    | 9            |
-| Graveyard             | graveyard | 8            |
-| [Gas Rigs](https://github.com/adamhleslie/astroduel2-overlay/wiki/Gas-Rigs)              | gasrigs   | 8            |
+| [Old Mines](https://github.com/adamhleslie/astroduel2-overlay/wiki/Old-Mines)         | mines     | 9            |
+| [Frontier](https://github.com/adamhleslie/astroduel2-overlay/wiki/Frontier)           | frontier  | 8            |
+| [Flare Watch](https://github.com/adamhleslie/astroduel2-overlay/wiki/Flare-Watch)     | flare     | 8            |
+| [Dark Lab](https://github.com/adamhleslie/astroduel2-overlay/wiki/Dark-Lab)           | darklab   | 8            |
+| [Echo City](https://github.com/adamhleslie/astroduel2-overlay/wiki/Echo-City)         | echocity  | 9            |
+| [Highrise](https://github.com/adamhleslie/astroduel2-overlay/wiki/Highrise)           | highrise  | 8            |
+| [Sunken Temple](https://github.com/adamhleslie/astroduel2-overlay/wiki/Sunken-Temple) | sunken    | 9            |
+| [Graveyard](https://github.com/adamhleslie/astroduel2-overlay/wiki/Graveyard)         | graveyard | 8            |
+| [Gas Rigs](https://github.com/adamhleslie/astroduel2-overlay/wiki/Gas-Rigs)           | gasrigs   | 8            |
 
 ### Layers
 
@@ -66,3 +66,5 @@ fg
 detail
 
 bg
+
+gravity
