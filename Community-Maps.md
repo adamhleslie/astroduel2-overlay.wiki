@@ -2,7 +2,7 @@
 
 ### Torsion
 
-**Author**: adamhleslie
+**Author**: AdamSubtractum
 
 **Link**: [Google Drive](https://drive.google.com/file/d/1fO3J5-vPStaz1FtuOqR_oSdzUDy10Axe/view)
 
@@ -12,7 +12,7 @@
 
 ### Boulder Dash
 
-**Author**: adamhleslie
+**Author**: AdamSubtractum
 
 **Link**: [Google Drive](https://drive.google.com/file/d/1bxNV2uq0Tq8ES54QwtBwHNKUrHur3Tvr/view)
 
