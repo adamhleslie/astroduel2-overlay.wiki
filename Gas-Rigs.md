@@ -9,6 +9,7 @@ spawn, detail
 
 ### Custom Properties
 `PlatformMove`: [70, 80, 100, 120, 180]
+- The distance platforms move before stopping, and returning to their starting position. 10 units = 1 tile.
 
 `SpaceBorder`: On
 
