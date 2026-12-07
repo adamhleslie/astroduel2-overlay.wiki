@@ -47,7 +47,7 @@ Deathmatch: The first 20 maps loaded will be displayed in the level picker.
 | --------------------- | --------- | ------------ |
 | [Old Mines](https://github.com/adamhleslie/astroduel2-overlay/wiki/Old-Mines) | mines     | 9            |
 | Frontier              | frontier  | 8            |
-| Flare Watch           | flare     | 8            |
+| [Flare Watch](https://github.com/adamhleslie/astroduel2-overlay/wiki/Flare-Watch)           | flare     | 8            |
 | Dark Lab              | darklab   | 8            |
 | Echo City             | echocity  | 9            |
 | Highrise              | highrise  | 8            |
