@@ -8,6 +8,16 @@
 
 <img width="640" height="360" alt="mines_Torsion" src="https://github.com/user-attachments/assets/3d666216-e4db-4eb7-905b-a748b446b848" />
 
+## Flare Watch
+
+### Homeworld
+
+**Author**: AdamSubtractum
+
+**Link**: [Google Drive](https://drive.google.com/file/d/15rndiTB1EW668g0RmXsN0Z78L1M0twYW/view?usp=drive_link)
+
+<img width="640" height="360" alt="flare_Homeworld" src="https://github.com/user-attachments/assets/7d4d95dd-1c1f-4684-aa11-f30a3a19f7b5" />
+
 ## Gas Rigs
 
 ### Boulder Dash
