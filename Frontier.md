@@ -1,10 +1,29 @@
 ## Default Content
 
 ### Layers
-TODO
+**fg**: fg1, fg2, weak1, weak2, sp2
+
+**bg**: bg2
+
+**far_bg**: bg1, exterior decorative tiles
+
+spawn, gravity, detail
 
 ### Custom Properties
-TODO
+`Asymmetric`: [N/A, On, Off]
+
+`CameraZoom`: [N/A, 0.8]
+
+`InsetBottom`, `InsetLeft`, `InsetRight`, `InsetTop`: [N/A, 0, 2, 4]
+- The number of tiles from the edge of the map that will be treated as out of bounds.
+
+`SpaceBorder`: On
+
+`SpawnOrder`: [N/A, ...]
+
+`WrapY`: [N/A, On]
+
+`v2`: On
 
 ## Cheat Sheet
 
