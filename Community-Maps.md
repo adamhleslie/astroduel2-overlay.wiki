@@ -8,6 +8,16 @@
 
 <img width="640" height="360" alt="mines_Torsion" src="https://github.com/user-attachments/assets/3d666216-e4db-4eb7-905b-a748b446b848" />
 
+## Frontier
+
+### The Collector
+
+**Author**: AdamSubtractum
+
+**Link**: [Google Drive](https://drive.google.com/file/d/1m6CadUvLgoqrP25iH-sG-2paGkTCS9hF/view)
+
+<img width="640" height="360" alt="frontier_TheCollector" src="https://github.com/user-attachments/assets/619c818a-d377-4f49-a0d3-b60e05443e59" />
+
 ## Flare Watch
 
 ### Homeworld
